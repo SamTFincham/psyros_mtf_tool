@@ -1,0 +1,2 @@
+# Frozen JSON files are identified by byte hashes in the reference reports.
+*.json -text whitespace=cr-at-eol

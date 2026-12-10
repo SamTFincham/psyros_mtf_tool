@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "dtype": "uint8",
+  "pixel_order": "row-major",
+  "description": "Synthetic crops; no private recorded images. Frozen pixels are authoritative inputs.",
+  "generator": "tools/mtf_reference/fixture_set.py",
+  "cases": [
+    {
+      "id": "sharp_vertical",
+      "kind": "edge",
+      "parameters": {
+        "sigma": 0.6
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "8fe0ecc3959894602a1b25caabe54a01c6afd12cfbee0fecde3c47ce2eef773e",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "standard_vertical",
+      "kind": "edge",
+      "parameters": {},
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "855a6654138e8a374a19068edec5bfc4d35724cdc85a6b131a5aac3c90ad506a",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "reverse_vertical",
+      "kind": "edge",
+      "parameters": {
+        "reverse": true
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "9dc1bf5c34f9d6e23df1b2883b142824d74e3d6e3694bc3a03937d0662e42a83",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "standard_horizontal",
+      "kind": "edge",
+      "parameters": {
+        "horizontal": true
+      },
+      "edge_is_vertical": false,
+      "shape": [
+        96,
+        128
+      ],
+      "pixels_sha256": "aec53ef6018a3a2096240d598e14b2c58c73c892c5e260fadb595364971d5223",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "reverse_horizontal_negative",
+      "kind": "edge",
+      "parameters": {
+        "horizontal": true,
+        "reverse": true,
+        "angle_deg": -5
+      },
+      "edge_is_vertical": false,
+      "shape": [
+        96,
+        128
+      ],
+      "pixels_sha256": "22016674d95566af0cca4075af227c511182be468a089e44488cba735f251a16",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "negative_eight_degrees",
+      "kind": "edge",
+      "parameters": {
+        "sigma": 1.5,
+        "angle_deg": -8
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "6172480de7d786be3539a8cd60fd5895b82ee121a80dcab1be681752ff2ac8de",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "positive_eight_degrees",
+      "kind": "edge",
+      "parameters": {
+        "sigma": 2,
+        "angle_deg": 8
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "f1d33efafc79de99beaaadad8db8bbaa7630f3425e71c76015426fc19720d0be",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "defocused",
+      "kind": "edge",
+      "parameters": {
+        "sigma": 4
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "9b86c1130a6ab8a7980c36490b37e1e516f6c961607b17657b0e2ff730ca77b1",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "thirty_degrees",
+      "kind": "edge",
+      "parameters": {
+        "height": 96,
+        "width": 160,
+        "angle_deg": 30
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        96,
+        160
+      ],
+      "pixels_sha256": "6bcb168aafe939fb439965138afec5f0acd9abd316e6c35ac6c173d37e059db4",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "forty_four_degrees",
+      "kind": "edge",
+      "parameters": {
+        "height": 96,
+        "width": 128,
+        "angle_deg": 44
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        96,
+        128
+      ],
+      "pixels_sha256": "82b5efdb5488aef95c4fb482477c08be7d33d23918d5a9775fa4db14ea4c512e",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "near_axis",
+      "kind": "edge",
+      "parameters": {
+        "angle_deg": 0.2
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "a85e7e82ee0532b088c875de13f091dc5058f4cc64704b5357ba6b12aeeb148c",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "axis_aligned",
+      "kind": "edge",
+      "parameters": {
+        "angle_deg": 0
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "8ed6a4f693178c95be07b5b19ca99be167d5de75703a8f2964336fa33f21595b",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "odd_dimensions_subpixel",
+      "kind": "edge",
+      "parameters": {
+        "height": 127,
+        "width": 95,
+        "phase_px": 0.37
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        127,
+        95
+      ],
+      "pixels_sha256": "ff4d153b4e83f091586c7e795d6db2d6ced77d14baabecabc5cfea3445fbe86d",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "half_pixel_phase",
+      "kind": "edge",
+      "parameters": {
+        "phase_px": 0.5
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "f3cbca6f2e1de2eadb62c74a8a0829ee1392ca237289b4d98fab10e96d5fa720",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "off_centre",
+      "kind": "edge",
+      "parameters": {
+        "phase_px": 20
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "cc1431ce7f1b979fd91b496bedd2c2c93d1b5e7938afcbf80ee921235297257c",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "curved_edge",
+      "kind": "edge",
+      "parameters": {
+        "curvature_px": 3
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "91e8387cd10b80dc40d2ae3b00e8889ccab216dc526a905ff094278d512d7fb7",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "low_contrast",
+      "kind": "edge",
+      "parameters": {
+        "black": 120,
+        "contrast": 8
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "4533d92e9f07ee37507b828bcab547e4daf7557fd492d1aa94218f5500a54201",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "noisy_edge",
+      "kind": "edge",
+      "parameters": {
+        "sigma": 2,
+        "noise_sigma": 8,
+        "seed": 2026
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "a62058020848e7804aca2a18e917f2343b71bec710bb4e3830246ae5499aeb77",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "clipped_edge",
+      "kind": "edge",
+      "parameters": {
+        "black": -20,
+        "contrast": 300,
+        "noise_sigma": 4,
+        "seed": 17
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "2c1b8a2d2d274e5e72a285512f3ea50e83139c265be65d6a99ceef1e57af3357",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "defocused_direction_regression",
+      "kind": "defocused_noise",
+      "parameters": {},
+      "edge_is_vertical": true,
+      "shape": [
+        277,
+        101
+      ],
+      "pixels_sha256": "b19ec2aa8bc21b9be1ab2e74b9496c0b272d1e927f3ba4e77b4e00dcb16eea43",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "orientation_conflict",
+      "kind": "mixed_edges",
+      "parameters": {},
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "ceb7f83fbc5bfeba1047fafa83218a8fa85088f86cc5e42ecc48ba96b397bfdf",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "constant_midgrey",
+      "kind": "constant",
+      "parameters": {
+        "value": 128
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "2203a98fd84adfbd3cbbfda33c94fcc2d33f0e1d6ebfa4e0ced17c5469ba54e5",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "constant_black",
+      "kind": "constant",
+      "parameters": {
+        "value": 0
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        128,
+        96
+      ],
+      "pixels_sha256": "f3cc103136423a57975750907ebc1d367e2985ac6338976d4d5a439f50323f4a",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    },
+    {
+      "id": "single_row",
+      "kind": "edge",
+      "parameters": {
+        "height": 1,
+        "width": 20
+      },
+      "edge_is_vertical": true,
+      "shape": [
+        1,
+        20
+      ],
+      "pixels_sha256": "82ebc0df62477c4b5e2af5855ffc5bdc70ab5ef145da20ececeb4f562813efab",
+      "sampling_um": 0.11924764148611074,
+      "frequency_lpmm": 1000.0
+    }
+  ]
+}

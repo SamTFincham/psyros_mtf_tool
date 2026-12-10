@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local agent working files
+.codex-local/
+.agent-output/
+.ai-output/
+*_ai_scratch.md
+*_agent_notes.md
+*_codex_notes.md
+*_review_scratch.md
+*_prompt_scratch.md
+
+build/
+dist/
+outputs/
+*.spec
+MtfTool.exe
+
+environments/*
+!environments/
+!environments/environment.yml
+
+*.tif
+*.tiff

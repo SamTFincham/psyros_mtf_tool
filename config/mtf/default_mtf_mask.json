@@ -1,0 +1,16 @@
+{
+  "format": "z-stack-explorer-mtf-mask",
+  "settings": {
+    "angle_deg": 5.0,
+    "columns": 7,
+    "coverage": 0.75,
+    "pitch_um": 89.0,
+    "region_width_px": 100.0,
+    "rows": 5,
+    "sampling_um": 0.11924764148611074,
+    "side_um": 44.0,
+    "x": 472.583434099154,
+    "y": 295.524919076191
+  },
+  "version": 1
+}

@@ -1,0 +1,18 @@
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.15
+  - pip=26.1.2
+  - tk=8.6.13
+  - imagecodecs=2026.1.14
+  - libblas=*=*openblas
+  - matplotlib-base=3.8.4
+  - numpy=1.26.4
+  - pillow=10.4.0
+  - pyinstaller=6.21.0
+  - pyinstaller-hooks-contrib=2026.6
+  - pytest=9.1.1
+  - tifffile=2025.12.20
+  - pip:
+      - opencv-python==4.10.0.84
+      - psyros-algorithms @ git+https://github.com/SamTFincham/Psyros-Algorithms.git@v1.8.0
