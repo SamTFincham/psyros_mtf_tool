@@ -1,0 +1,428 @@
+[
+  {
+    "key": "R1C1_right_63",
+    "region": {
+      "identifier": "R1C1:right",
+      "side": "right",
+      "bounds": [
+        691,
+        296,
+        792,
+        573
+      ],
+      "is_vertical": true,
+      "expected_angle_deg": -4.999999999999988
+    },
+    "slice": 63,
+    "focused": true,
+    "source_file": "SLANTED_EDGE_NO_COVER_1_MMStack_Pos0.ome.tif",
+    "pixels_sha256": "0fb0e8f4947ac9358ca765e31c13aeffed9fb290eccb214d73bd265271491adb",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "dataset": "lp004-no-cover"
+  },
+  {
+    "key": "R1C1_right_121",
+    "region": {
+      "identifier": "R1C1:right",
+      "side": "right",
+      "bounds": [
+        691,
+        296,
+        792,
+        573
+      ],
+      "is_vertical": true,
+      "expected_angle_deg": -4.999999999999988
+    },
+    "slice": 121,
+    "focused": false,
+    "source_file": "SLANTED_EDGE_NO_COVER_1_MMStack_Pos0.ome.tif",
+    "pixels_sha256": "0cc124961e5232f2c2b1198a071a6ca4d80b0fa139badc0f4d54d99c4af2fdb8",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "dataset": "lp004-no-cover",
+    "raw_mtf_upper_bound": 0.06
+  },
+  {
+    "key": "R2C1_right_63",
+    "region": {
+      "identifier": "R2C1:right",
+      "side": "right",
+      "bounds": [
+        691,
+        1025,
+        792,
+        1302
+      ],
+      "is_vertical": true,
+      "expected_angle_deg": -4.999999999999987
+    },
+    "slice": 63,
+    "focused": true,
+    "source_file": "SLANTED_EDGE_NO_COVER_1_MMStack_Pos0.ome.tif",
+    "pixels_sha256": "0265243bcb95a1431798107764915aadcdc6676cf3215288359b2c33530221c5",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "dataset": "lp004-no-cover"
+  },
+  {
+    "key": "R2C1_right_121",
+    "region": {
+      "identifier": "R2C1:right",
+      "side": "right",
+      "bounds": [
+        691,
+        1025,
+        792,
+        1302
+      ],
+      "is_vertical": true,
+      "expected_angle_deg": -4.999999999999987
+    },
+    "slice": 121,
+    "focused": false,
+    "source_file": "SLANTED_EDGE_NO_COVER_1_MMStack_Pos0.ome.tif",
+    "pixels_sha256": "9a3cb13c0e2b41387d9ae50bfbfa7ea0a6a4a9bf4f54fa7c4ae6ff236ca979f9",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "dataset": "lp004-no-cover",
+    "raw_mtf_upper_bound": 0.06
+  },
+  {
+    "key": "R1C2_bottom_66",
+    "region": {
+      "identifier": "R1C2:bottom",
+      "side": "bottom",
+      "bounds": [
+        1133,
+        551,
+        1410,
+        652
+      ],
+      "is_vertical": false,
+      "expected_angle_deg": 5.000000000000003
+    },
+    "slice": 66,
+    "focused": true,
+    "source_file": "SLANTED_EDGE_NO_COVER_1_MMStack_Pos0.ome.tif",
+    "pixels_sha256": "d4bf116a69bfeaefed4afa21d55c45ee9d3404d30e24af97e5aacc7d03eb6baa",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "dataset": "lp004-no-cover"
+  },
+  {
+    "key": "R1C2_bottom_143",
+    "region": {
+      "identifier": "R1C2:bottom",
+      "side": "bottom",
+      "bounds": [
+        1133,
+        551,
+        1410,
+        652
+      ],
+      "is_vertical": false,
+      "expected_angle_deg": 5.000000000000003
+    },
+    "slice": 143,
+    "focused": false,
+    "source_file": "SLANTED_EDGE_NO_COVER_1_MMStack_Pos0.ome.tif",
+    "pixels_sha256": "070756266b250513ba3c415d6e345da7317a6f0818a5879652f3bb3b937b1cd1",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "dataset": "lp004-no-cover",
+    "raw_mtf_upper_bound": 0.06
+  },
+  {
+    "key": "R1C3_bottom_63",
+    "region": {
+      "identifier": "R1C3:bottom",
+      "side": "bottom",
+      "bounds": [
+        1863,
+        551,
+        2139,
+        652
+      ],
+      "is_vertical": false,
+      "expected_angle_deg": 5.00000000000001
+    },
+    "slice": 63,
+    "focused": true,
+    "source_file": "SLANTED_EDGE_NO_COVER_1_MMStack_Pos0.ome.tif",
+    "pixels_sha256": "e1dab29f250a24327668839161466e248f61e4ba30b873f95a918349fa4fa3fb",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "dataset": "lp004-no-cover"
+  },
+  {
+    "key": "R1C3_bottom_143",
+    "region": {
+      "identifier": "R1C3:bottom",
+      "side": "bottom",
+      "bounds": [
+        1863,
+        551,
+        2139,
+        652
+      ],
+      "is_vertical": false,
+      "expected_angle_deg": 5.00000000000001
+    },
+    "slice": 143,
+    "focused": false,
+    "source_file": "SLANTED_EDGE_NO_COVER_1_MMStack_Pos0.ome.tif",
+    "pixels_sha256": "954c431087be08f5c342e6412c9d4b40dabf47e2f192381a5cac29c947c54ee5",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "dataset": "lp004-no-cover",
+    "raw_mtf_upper_bound": 0.06
+  },
+  {
+    "key": "R1C4_bottom_60",
+    "region": {
+      "identifier": "R1C4:bottom",
+      "side": "bottom",
+      "bounds": [
+        2592,
+        551,
+        2869,
+        652
+      ],
+      "is_vertical": false,
+      "expected_angle_deg": 5.000000000000003
+    },
+    "slice": 60,
+    "focused": true,
+    "source_file": "SLANTED_EDGE_NO_COVER_1_MMStack_Pos0.ome.tif",
+    "pixels_sha256": "c40a2914af04aa1515a3318b83db62b240f72eed26cba92f8f12ed99268eb2b2",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "dataset": "lp004-no-cover"
+  },
+  {
+    "key": "R1C4_bottom_153",
+    "region": {
+      "identifier": "R1C4:bottom",
+      "side": "bottom",
+      "bounds": [
+        2592,
+        551,
+        2869,
+        652
+      ],
+      "is_vertical": false,
+      "expected_angle_deg": 5.000000000000003
+    },
+    "slice": 153,
+    "focused": false,
+    "source_file": "SLANTED_EDGE_NO_COVER_1_MMStack_Pos0.ome.tif",
+    "pixels_sha256": "165117f1e02a32641cbae8bcc7f31e397f171126626780ffb25fe80744734f73",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "dataset": "lp004-no-cover",
+    "raw_mtf_upper_bound": 0.06
+  },
+  {
+    "key": "R4C1_bottom_67",
+    "region": {
+      "identifier": "R4C1:bottom",
+      "side": "bottom",
+      "bounds": [
+        403,
+        2740,
+        680,
+        2841
+      ],
+      "is_vertical": false,
+      "expected_angle_deg": 5.000000000000056
+    },
+    "slice": 67,
+    "focused": true,
+    "source_file": "SLANTED_EDGE_NO_COVER_1_MMStack_Pos0.ome.tif",
+    "pixels_sha256": "77a063d59dd8dbbe2cbb532dfb21e11eaf4584c069e7d3b490e18d9ab6e9b3a5",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "dataset": "lp004-no-cover"
+  },
+  {
+    "key": "R4C1_bottom_159",
+    "region": {
+      "identifier": "R4C1:bottom",
+      "side": "bottom",
+      "bounds": [
+        403,
+        2740,
+        680,
+        2841
+      ],
+      "is_vertical": false,
+      "expected_angle_deg": 5.000000000000056
+    },
+    "slice": 159,
+    "focused": false,
+    "source_file": "SLANTED_EDGE_NO_COVER_1_MMStack_Pos0.ome.tif",
+    "pixels_sha256": "899a66b3bbb7996be6f80ddb227686223fe775fc9b79224845184fbf54a57e8d",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "dataset": "lp004-no-cover",
+    "raw_mtf_upper_bound": 0.06
+  },
+  {
+    "key": "lp004-cover_R1C1_right_0",
+    "dataset": "lp004-cover",
+    "region": {
+      "identifier": "R1C1:right",
+      "side": "right",
+      "bounds": [
+        716,
+        262,
+        817,
+        539
+      ],
+      "is_vertical": true,
+      "expected_angle_deg": -5.423218250274657
+    },
+    "slice": 0,
+    "focused": false,
+    "source_file": "SLANTED_EDGE_COVER_1_MMStack_Pos0.ome.tif",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "pixels_sha256": "a03c38d99bc6fc074224023c16c80c9e5b8e6f5222b84611a7068143e3eba114"
+  },
+  {
+    "key": "lp004-cover_R3C4_bottom_0",
+    "dataset": "lp004-cover",
+    "region": {
+      "identifier": "R3C4:bottom",
+      "side": "bottom",
+      "bounds": [
+        2600,
+        1988,
+        2876,
+        2089
+      ],
+      "is_vertical": false,
+      "expected_angle_deg": 5.469094753265407
+    },
+    "slice": 0,
+    "focused": false,
+    "source_file": "SLANTED_EDGE_COVER_1_MMStack_Pos0.ome.tif",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "pixels_sha256": "67783f130f67d2b2080c42861cf27d1412bb79329cafe523392d2ffdcf1e734c"
+  },
+  {
+    "key": "lp004-cover_R1C1_right_108",
+    "dataset": "lp004-cover",
+    "region": {
+      "identifier": "R1C1:right",
+      "side": "right",
+      "bounds": [
+        716,
+        262,
+        817,
+        539
+      ],
+      "is_vertical": true,
+      "expected_angle_deg": -5.423218250274657
+    },
+    "slice": 108,
+    "focused": true,
+    "source_file": "SLANTED_EDGE_COVER_1_MMStack_Pos0.ome.tif",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "pixels_sha256": "bc1fec4eada88226e476afd2cb4045f12ce7f1f4e9da56abe929d077a6af240f"
+  },
+  {
+    "key": "lp004-cover_R3C4_bottom_108",
+    "dataset": "lp004-cover",
+    "region": {
+      "identifier": "R3C4:bottom",
+      "side": "bottom",
+      "bounds": [
+        2600,
+        1988,
+        2876,
+        2089
+      ],
+      "is_vertical": false,
+      "expected_angle_deg": 5.469094753265407
+    },
+    "slice": 108,
+    "focused": true,
+    "source_file": "SLANTED_EDGE_COVER_1_MMStack_Pos0.ome.tif",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "pixels_sha256": "daf9bde1eb025b62c48a8a7625c99751aea627f8edd4df23caf8067cfc5d9791"
+  },
+  {
+    "key": "alignment-jig_R1C1_right_0",
+    "dataset": "alignment-jig",
+    "region": {
+      "identifier": "R1C1:right",
+      "side": "right",
+      "bounds": [
+        614,
+        170,
+        715,
+        447
+      ],
+      "is_vertical": true,
+      "expected_angle_deg": -5.440331459045432
+    },
+    "slice": 0,
+    "focused": false,
+    "source_file": "frame_000_z_12436_um.tiff",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "pixels_sha256": "1d4cc955ee8cac51a6a089424d0ef0fe323e41669aebc0966a2898bced7fbb0a"
+  },
+  {
+    "key": "alignment-jig_R3C4_bottom_0",
+    "dataset": "alignment-jig",
+    "region": {
+      "identifier": "R3C4:bottom",
+      "side": "bottom",
+      "bounds": [
+        2558,
+        1929,
+        2835,
+        2030
+      ],
+      "is_vertical": false,
+      "expected_angle_deg": 5.107836246490487
+    },
+    "slice": 0,
+    "focused": false,
+    "source_file": "frame_000_z_12436_um.tiff",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "pixels_sha256": "91264b9a6a1657dd0b344c563a9ec021240a5af9e76cbfbc9edd547862c984aa"
+  },
+  {
+    "key": "alignment-jig_R1C1_right_19",
+    "dataset": "alignment-jig",
+    "region": {
+      "identifier": "R1C1:right",
+      "side": "right",
+      "bounds": [
+        614,
+        170,
+        715,
+        447
+      ],
+      "is_vertical": true,
+      "expected_angle_deg": -5.440331459045432
+    },
+    "slice": 19,
+    "focused": true,
+    "source_file": "frame_019_z_12455_um.tiff",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "pixels_sha256": "6e35c2a99983f7cdd849771b34456971ac1f44b7d32d702acc1d8ce95a40c728"
+  },
+  {
+    "key": "alignment-jig_R3C4_bottom_19",
+    "dataset": "alignment-jig",
+    "region": {
+      "identifier": "R3C4:bottom",
+      "side": "bottom",
+      "bounds": [
+        2558,
+        1929,
+        2835,
+        2030
+      ],
+      "is_vertical": false,
+      "expected_angle_deg": 5.107836246490487
+    },
+    "slice": 19,
+    "focused": true,
+    "source_file": "frame_019_z_12455_um.tiff",
+    "sampling_um_per_pixel": 0.11924764148611074,
+    "pixels_sha256": "203643bcdb46751c98a00b3f6f57c0fbaa3b1e0df1953229651d1bf7af997298"
+  }
+]

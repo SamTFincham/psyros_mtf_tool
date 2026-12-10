@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "retrieved_utc": "2026-12-03T19:27:00+00:00",
+  "publisher_page": "http://burnsdigitalimaging.com/software/sfrmat/",
+  "transport": "Publisher-linked HTTP downloads; content pinned by SHA-256.",
+  "reference_profile": {
+    "io": 1,
+    "del": 1,
+    "npol": 5,
+    "wflag": 0,
+    "alpha": 1,
+    "input": "grayscale uint8 supplied as linear intensities; transpose horizontal mask regions before the reference auto-orientation step",
+    "output_frequency_units": "cycles per original image pixel normal to the fitted edge"
+  },
+  "references": {
+    "matlab": {
+      "source_url": "http://burnsdigitalimaging.com/Software/sfrmat5/sfrmat5_dist.zip",
+      "archive_sha256": "3dbfc7211fd0307ad3d4592afaa88ac5e3f096970c6496585d568640f0fa4abf",
+      "archive_bytes": 502332,
+      "files": {
+        "vendor/matlab/ahamming.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/ahamming.m",
+          "sha256": "72ccdf62f8d9f91a3781f8d70386cee570c63396d676a7ea7756c5584691412b",
+          "bytes": 589
+        },
+        "vendor/matlab/cent.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/cent.m",
+          "sha256": "5b4c8e1f8df7aef9d841c81733f47b4e9f600633daa1196e76a961082d34dca7",
+          "bytes": 677
+        },
+        "vendor/matlab/centerfig.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/centerfig.m",
+          "sha256": "b5772397c336320cf83f651d49c874ffc56ce7bf778fc60a8117f0b24695fabf",
+          "bytes": 665
+        },
+        "vendor/matlab/centroid.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/centroid.m",
+          "sha256": "0e4f82f76973356df05b50e3f35debe023a33fcccd2ee6cd3016d81ad1688b50",
+          "bytes": 335
+        },
+        "vendor/matlab/clip.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/clip.m",
+          "sha256": "a9b8f5f1450c4f5b1d909b63833bba8914d2f50e728b3e0f7d5b9de85ecd543d",
+          "bytes": 739
+        },
+        "vendor/matlab/clipping.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/clipping.m",
+          "sha256": "743a5006baf1e58d54c8a587493a28c3b1c9ece6b78994e89ae393d1718cfaea",
+          "bytes": 1125
+        },
+        "vendor/matlab/deriv1.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/deriv1.m",
+          "sha256": "667d1c95368d9de2add4d4d9847d0d735e3e5dd874f1d3deebacfa68db14b601",
+          "bytes": 753
+        },
+        "vendor/matlab/findedge2.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/findedge2.m",
+          "sha256": "32d5f264c3deef16e1ff461b25e1d491ffbf1bce8e704d0c0f620371900b5b49",
+          "bytes": 1034
+        },
+        "vendor/matlab/findfreq.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/findfreq.m",
+          "sha256": "0092b93cf98538ee6887a1e223dbc3086e865023ac8e4781f4d0dc2838651685",
+          "bytes": 1468
+        },
+        "vendor/matlab/fir2fix.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/fir2fix.m",
+          "sha256": "0a94f052865de2122a542c322ac6b92c1b833e5010799670105e15b937442fed",
+          "bytes": 1033
+        },
+        "vendor/matlab/getroi.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/getroi.m",
+          "sha256": "dc25b14c04f5aa6382c51bf9f14bb308b925895c9ba60fcf50f99093055d77b1",
+          "bytes": 4257
+        },
+        "vendor/matlab/imageread.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/imageread.m",
+          "sha256": "2f30cebc5568715ed4c12e8cf4ced8eeec868391ce311fe58bbb7c95eb99f77d",
+          "bytes": 2613
+        },
+        "vendor/matlab/imagesc1.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/imagesc1.m",
+          "sha256": "53187358dd34fc42e4ff747f4373726c69031260061d3d072dab23a7aa40f1a9",
+          "bytes": 204
+        },
+        "vendor/matlab/inbox2.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/inbox2.m",
+          "sha256": "673e8ad24a8bee95d10bae23111bb0d10b7cd7b5a931c9ea189179d6ac1b121c",
+          "bytes": 1629
+        },
+        "vendor/matlab/inbox4.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/inbox4.m",
+          "sha256": "47938594c16cdf6da7d7882808041e247bc1bf12bac7f024fe7b1368f120d935",
+          "bytes": 2472
+        },
+        "vendor/matlab/polyfit_convert.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/polyfit_convert.m",
+          "sha256": "29ece9421e3a610f1b61a38982470da31fc13c1325438b08b9de05ecc7ed262d",
+          "bytes": 509
+        },
+        "vendor/matlab/project2.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/project2.m",
+          "sha256": "e0258b34e75e5f60479598185632c3ab6558293563530a4aef417a1d6e3084f4",
+          "bytes": 2975
+        },
+        "vendor/matlab/readptw.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/readptw.m",
+          "sha256": "944934e8e756ade6b07b481badc5a0ba6706cd5ad22882b38823289b5d8ee072",
+          "bytes": 1940
+        },
+        "vendor/matlab/results5.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/results5.m",
+          "sha256": "3fd15df011b7df86b5b336d88a20970a70676d1668012df523b1d0b94c09a61d",
+          "bytes": 4219
+        },
+        "vendor/matlab/rotate90.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/rotate90.m",
+          "sha256": "dc7ce00c54852aa453f26d483f3cbd5bbd14190b734a68af1d9b911d3d95011a",
+          "bytes": 871
+        },
+        "vendor/matlab/rotatev2.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/rotatev2.m",
+          "sha256": "fbd6281f70788059a2ed35b295998543fa39ef82b0a79a7741960ca8e71242d9",
+          "bytes": 891
+        },
+        "vendor/matlab/rsquare.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/rsquare.m",
+          "sha256": "05c805c7256d9eb97eabd0a87e330c08978f6b1f56c8aed750a5f85f2bf44f35",
+          "bytes": 2470
+        },
+        "vendor/matlab/sampeff.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/sampeff.m",
+          "sha256": "e8d53bf952fe344bf09420e24115b26294efe253a4f5f2fa62d16a202521fd95",
+          "bytes": 2227
+        },
+        "vendor/matlab/sfrmat5.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/sfrmat5.m",
+          "sha256": "5a1abebc00aca7a8c24147a46ffe1a038ecdced6bcccc26056110a833695c697",
+          "bytes": 21515
+        },
+        "vendor/matlab/splash.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/splash.m",
+          "sha256": "580b8ce3f52c7f6b31236227de4e0a1839b0bfed01ab7946ff7c120b09797db1",
+          "bytes": 1990
+        },
+        "vendor/matlab/test_sfrmat5.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/test_sfrmat5.m",
+          "sha256": "fd89bd4eac2c12421b2b52fec0a1c1c80f5aa46ed091c60f0c2f115c6cf889f3",
+          "bytes": 542
+        },
+        "vendor/matlab/tukey2.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/tukey2.m",
+          "sha256": "be3c7ce28ec66896d3114d49b2f2c1396b22c2799f13e0921267dca6204087c4",
+          "bytes": 1284
+        },
+        "vendor/matlab/uigetimage.m": {
+          "archive_member": "sfrmat5_dist/sfrmat5/uigetimage.m",
+          "sha256": "b76de8b09b96f1aca899c16d0b6c696411dbbf64be19a242a1cf647511d5aa11",
+          "bytes": 3369
+        }
+      },
+      "identity": "SFRMAT5 v1, 28 February 2023 header, ISO 12233 edition 4",
+      "execution_status": "not_executed",
+      "licence": "BSD-2-Clause, Peter D. Burns",
+      "extra_files": {
+        "vendor/matlab/readme.txt": {
+          "source_url": "http://burnsdigitalimaging.com/Software/sfrmat5/sfrmat5_readme.txt",
+          "sha256": "9c2c303d6c05df6995ed40750b67d8338683bff468c27025e1278178ab0503aa"
+        },
+        "vendor/matlab/LICENSE.txt": {
+          "source_url": "http://losburns.com/imaging/sfrmat3/sfrmat3_post/src/Burns_BSD_license.txt",
+          "sha256": "70814b76997f92bb28b41dba53146d7cd940b2d2cb608f4ca9dddfcaf89119f8"
+        }
+      }
+    },
+    "python": {
+      "source_url": "http://burnsdigitalimaging.com/Software/sfrmat5/python_sfrmat5.zip",
+      "archive_sha256": "372f75c03b6de597ab6049210dc94004cdc8f9f8273c616ac829098322c1fe2b",
+      "archive_bytes": 87438,
+      "files": {
+        "vendor/python/rsquare.py": {
+          "archive_member": "python_sfrmat5/rsquare.py",
+          "sha256": "b5ac63d238ebff3bfac164bc256b037e09ac0ead71422f66e1546f5a02483451",
+          "bytes": 4040
+        },
+        "vendor/python/tukey2.py": {
+          "archive_member": "python_sfrmat5/tukey2.py",
+          "sha256": "538ebfe1e8faec5c7a2de575c1b63eb6e973ec89e2b24e6c90533887dea826d5",
+          "bytes": 3756
+        },
+        "vendor/python/readptw.py": {
+          "archive_member": "python_sfrmat5/readptw.py",
+          "sha256": "710e3f951f6c739b0f1a202fe3222a749aeaad43da5c117dd92a6307c67573af",
+          "bytes": 4219
+        },
+        "vendor/python/ahamming.py": {
+          "archive_member": "python_sfrmat5/ahamming.py",
+          "sha256": "891c65af6e4adf27beb655e325ac3e6b2cdb731b66b8fedd6f58df14e3869080",
+          "bytes": 2727
+        },
+        "vendor/python/sfrmat5.py": {
+          "archive_member": "python_sfrmat5/sfrmat5.py",
+          "sha256": "0eb6b91f036fe4f9e1380cbaee37e1ee8fbc9a50eaec985e5320741133705354",
+          "bytes": 28831
+        },
+        "vendor/python/inbox2.py": {
+          "archive_member": "python_sfrmat5/inbox2.py",
+          "sha256": "30a8bbae63125d7348602d07aa53c13e21cc85e94b743220aaad60fef0c4ea77",
+          "bytes": 5493
+        },
+        "vendor/python/uigetimage.py": {
+          "archive_member": "python_sfrmat5/uigetimage.py",
+          "sha256": "8de3549220b977cb97c56d7d3e6e1dcef52dbd61ffc1a188dce61b54b2b1534e",
+          "bytes": 4560
+        },
+        "vendor/python/centerfig.py": {
+          "archive_member": "python_sfrmat5/centerfig.py",
+          "sha256": "40f69618b8c873f509c07c46bc90c5d69571e3fffc77853024989995030f0295",
+          "bytes": 3445
+        },
+        "vendor/python/cent.py": {
+          "archive_member": "python_sfrmat5/cent.py",
+          "sha256": "e2d2e9a5f5539b845e88d0fd15d17fc110271d3962de20a1d95819beeb2517f3",
+          "bytes": 3195
+        },
+        "vendor/python/rotatev2.py": {
+          "archive_member": "python_sfrmat5/rotatev2.py",
+          "sha256": "5fbb14278d6c7b7a8cbfd702027daff65ff95cca0fab0b2e82c03c8a62aed401",
+          "bytes": 3492
+        },
+        "vendor/python/centroid.py": {
+          "archive_member": "python_sfrmat5/centroid.py",
+          "sha256": "6f537cfc9e4ec6a1edf4e36c41cdd945cac63ff6dbd5691d3817d0ba98efe267",
+          "bytes": 2440
+        },
+        "vendor/python/polyfit_convert.py": {
+          "archive_member": "python_sfrmat5/polyfit_convert.py",
+          "sha256": "ae5fb6826858cf7f4b8c7d4fd17d4ee12edcc383e018044ae01d3094143551a3",
+          "bytes": 4175
+        },
+        "vendor/python/rotate90.py": {
+          "archive_member": "python_sfrmat5/rotate90.py",
+          "sha256": "212a13eb05c5df88409e1504444d3dbbd92003282bd8836558d86f15e1bce516",
+          "bytes": 3396
+        },
+        "vendor/python/findedge2.py": {
+          "archive_member": "python_sfrmat5/findedge2.py",
+          "sha256": "8b3f3b324a44ce7bffdb07eaea0c98a6d4fde511694991ed303640e73daecf36",
+          "bytes": 6049
+        },
+        "vendor/python/imageread.py": {
+          "archive_member": "python_sfrmat5/imageread.py",
+          "sha256": "16a6f30859df9af7816cf6082d2aed65423f4b2118e6ec73198544ba38347467",
+          "bytes": 5381
+        },
+        "vendor/python/project2.py": {
+          "archive_member": "python_sfrmat5/project2.py",
+          "sha256": "20972bdb2ac8f855f11876a125c6f8091a0661c2368f9e110cbeae12dadc64f3",
+          "bytes": 5826
+        },
+        "vendor/python/README.md": {
+          "archive_member": "python_sfrmat5/README.md",
+          "sha256": "cd99901cbd73841f229cd10f0bc6afc3ace32a32b62c3b4d038b7d51e55af6d2",
+          "bytes": 165
+        },
+        "vendor/python/inbox4.py": {
+          "archive_member": "python_sfrmat5/inbox4.py",
+          "sha256": "27a600babbdc14b4a94d4b20a287f95dd822f4e6faf983c1a269b645ef75cf5c",
+          "bytes": 7413
+        },
+        "vendor/python/clipping.py": {
+          "archive_member": "python_sfrmat5/clipping.py",
+          "sha256": "8026680f01a961ad13a07ce26088f3d21ff0e417fff97609a537e4a19298ea1d",
+          "bytes": 3992
+        },
+        "vendor/python/deriv1.py": {
+          "archive_member": "python_sfrmat5/deriv1.py",
+          "sha256": "9b5d9b23da3ab97c5bd526242d5bd15239775443cf4accb9065eb119464915fe",
+          "bytes": 3274
+        },
+        "vendor/python/polyfit.py": {
+          "archive_member": "python_sfrmat5/polyfit.py",
+          "sha256": "b70d99810b21a2853ed7884523a406a307ee1f09c440314f882d465f4276e153",
+          "bytes": 11492
+        },
+        "vendor/python/getroi.py": {
+          "archive_member": "python_sfrmat5/getroi.py",
+          "sha256": "c60431a1cd0ae5630d6a111bbafff504512e202e080a1efc7fe776cc03f46cc9",
+          "bytes": 5604
+        },
+        "vendor/python/imagesc1.py": {
+          "archive_member": "python_sfrmat5/imagesc1.py",
+          "sha256": "403e79912d231758ad6b0cf12d6e9be2268f4120b48b76bb68c4e4f67cfac6bb",
+          "bytes": 3556
+        },
+        "vendor/python/results5.py": {
+          "archive_member": "python_sfrmat5/results5.py",
+          "sha256": "cde1de1b44c4668c3b998983fd9e45b1830fa2cc53c6d45b6d45622d2b8e3adf",
+          "bytes": 10444
+        },
+        "vendor/python/fir2fix.py": {
+          "archive_member": "python_sfrmat5/fir2fix.py",
+          "sha256": "3a3188fd4d5a364aa3b3415402088e72994475bd731e37ea55f9e2c8a731a133",
+          "bytes": 3118
+        },
+        "vendor/python/license.txt": {
+          "archive_member": "python_sfrmat5/license.txt",
+          "sha256": "8b6ea13cda8a0055f72a63a56b39514c72428d5cce7a3b4048c79812e1b27635",
+          "bytes": 3236
+        },
+        "vendor/python/clip.py": {
+          "archive_member": "python_sfrmat5/clip.py",
+          "sha256": "94d76930407cefa4cb6306d53c842324c4f1e415c01b2d3019ae3a1969510c08",
+          "bytes": 3117
+        },
+        "vendor/python/findfreq.py": {
+          "archive_member": "python_sfrmat5/findfreq.py",
+          "sha256": "5ae5535391dbc2f93c5f7940db71f99a5bacc21e5709b08966e723448eb7d84e",
+          "bytes": 4808
+        },
+        "vendor/python/sampeff.py": {
+          "archive_member": "python_sfrmat5/sampeff.py",
+          "sha256": "eb1fa0801d953d7485232f16cde3045a6978ebf5171b5c9e00ba99c11b0c7d20",
+          "bytes": 5152
+        },
+        "vendor/python/splash.py": {
+          "archive_member": "python_sfrmat5/splash.py",
+          "sha256": "53adac695f46b56d7524e88338ee6dde6c317ccdf4e0973912f4bc359f40061f",
+          "bytes": 5176
+        }
+      },
+      "identity": "Publisher-distributed Python release candidate; main header 5 May 2026; no release tag",
+      "execution_status": "python_reference_only_not_matlab_parity",
+      "licence": "BSD-3-Clause, NVIDIA CORPORATION & AFFILIATES; upstream Burns notice retained",
+      "excluded": "Upstream test_sfrmat5.py GUI demo and macOS metadata; no calculation modules changed",
+      "headless_adapter": "Spreadsheet export module results5 is replaced with a raising guard; this function is unreachable for io=1. No numerical functions are replaced."
+    }
+  }
+}

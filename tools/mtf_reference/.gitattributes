@@ -1,0 +1,2 @@
+# Preserve upstream bytes and formatting required by the reference lock.
+vendor/** -text -whitespace
